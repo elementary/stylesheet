@@ -12,4 +12,4 @@ Architecture: all
 Suggests: elementary-icon-theme
 Description: the elementary GTK stylesheet
  The official elementary GTK stylesheet.
- Supports GTK versions 2 and 3.
+ Supports GTK versions 3 and 4.
