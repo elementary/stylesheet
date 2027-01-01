@@ -4,7 +4,7 @@
   <!-- NOTE: this ID format is required for automatic Flatpak theme matching -->
   <id>org.gtk.Gtk3theme.elementary</id>
   <metadata_license>CC0-1.0</metadata_license>
-  <project_license>GPL-3.0+</project_license>
+  <project_license>LicenseRef-free=https://github.com/elementary/stylesheet/blob/main/COPYING</project_license>
   <name>System Stylesheet</name>
   <summary>The look and feel for elementary OS</summary>
   <description>
