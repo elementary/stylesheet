@@ -2,19 +2,19 @@ io.elementary.stylesheet (8.2.2) noble; urgency=medium
 
   * Release 8.2.2 (#1346)
 
- -- elementary, Inc. <builds@elementary.io>  Tue, 02 Dec 2025 18:31:18 +0000
+ -- elementary <builds@elementary.io>  Tue, 02 Dec 2025 18:31:18 +0000
 
 io.elementary.stylesheet (8.2.1) noble; urgency=medium
 
   * Release 8.2.1 (#1323)
 
- -- elementary, Inc. <builds@elementary.io>  Tue, 13 May 2025 15:34:08 +0000
+ -- elementary <builds@elementary.io>  Tue, 13 May 2025 15:34:08 +0000
 
 io.elementary.stylesheet (8.2.0) noble; urgency=medium
 
   * Release 8.2.0 (#1305)
 
- -- elementary, Inc. <builds@elementary.io>  Thu, 21 Nov 2024 00:07:52 +0000
+ -- elementary <builds@elementary.io>  Thu, 21 Nov 2024 00:07:52 +0000
 
 io.elementary.stylesheet (8.1.0) noble; urgency=medium
 
@@ -80,4 +80,4 @@ io.elementary.stylesheet (5.9.9) focal; urgency=medium
 
   * Initial release
 
- -- elementary, Inc. <builds@elementary.io>  Mon, 27 Apr 2020 17:04:12 -0700
+ -- elementary <builds@elementary.io>  Mon, 27 Apr 2020 17:04:12 -0700
