@@ -2,7 +2,7 @@ Source: io.elementary.stylesheet
 Section: x11
 Priority: extra
 Maintainer: elementary <builds@elementary.io>
-Build-Depends: debhelper (>= 10.5.1),
+Build-Depends: debhelper-compat (= 13),
                meson (>= 0.44.0),
                sassc
 Standards-Version: 4.1.1
