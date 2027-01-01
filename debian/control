@@ -11,6 +11,6 @@ Package: io.elementary.stylesheet
 Architecture: all
 Depends: ${misc:Depends}
 Suggests: elementary-icon-theme
-Description: the elementary GTK stylesheet
+Description: elementary GTK stylesheet
  The official elementary GTK stylesheet.
  Supports GTK versions 3 and 4.
