@@ -1,6 +1,6 @@
 Source: io.elementary.stylesheet
 Section: x11
-Priority: extra
+Priority: optional
 Maintainer: elementary <builds@elementary.io>
 Build-Depends: debhelper-compat (= 13),
                meson (>= 0.44.0),
